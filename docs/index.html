@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aravinth Kumar, Senior Angular Developer. Portfolio featuring performance engineering, enterprise SaaS projects, and an interactive Angular dashboard demo.">
+  <meta name="theme-color" content="#10181c">
+  <title>Aravinth Kumar | Senior Angular Developer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#main">Aravinth Kumar<span aria-hidden="true">.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Senior Angular Developer</p>
+          <h1 id="hero-title">Angular apps built to handle real data.</h1>
+          <p class="intro">I’m Aravinth Kumar. I build enterprise SaaS interfaces, improve slow Angular screens, and help teams maintain and upgrade existing applications.</p>
+          <div class="actions">
+            <a class="button primary" href="dashboard/index.html">Try the dashboard demo</a>
+            <a class="button secondary" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <figure class="benchmark" aria-labelledby="benchmark-label">
+          <figcaption id="benchmark-label">Inventory dashboard benchmark</figcaption>
+          <p class="chart-subtitle">Rows mounted in the DOM</p>
+          <div class="chart" role="list" aria-label="Measured DOM row counts at the top of the list">
+            <div class="chart-entry" role="listitem">
+              <div class="chart-label"><span>Standard rendering</span><strong>1,000</strong></div>
+              <div class="bar-track" aria-hidden="true"><div class="bar standard"></div></div>
+            </div>
+            <div class="chart-entry" role="listitem">
+              <div class="chart-label"><span>CDK Virtual Scroll</span><strong>11</strong></div>
+              <div class="bar-track" aria-hidden="true"><div class="bar virtual"></div></div>
+            </div>
+          </div>
+          <div class="benchmark-note">Chromium test at the top of a list of 1,000 synthetic inventory records.</div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="wrap section" id="work" aria-labelledby="work-title">
+      <p class="eyebrow">Portfolio</p>
+      <h2 id="work-title">Selected work</h2>
+      <article class="featured">
+        <div class="featured-copy">
+          <p class="project-type">Interactive demo · Synthetic data</p>
+          <h3>Angular dashboard performance</h3>
+          <p>Compare standard rendering with CDK Virtual Scroll using identical data, filters, and row markup. The live counter shows how many rows each mode keeps mounted.</p>
+          <a class="button dark" href="dashboard/index.html">Open the interactive demo</a>
+        </div>
+        <div class="demo-guide">
+          <h4>What to test</h4>
+          <ol>
+            <li>Take note of <strong>Rows in the DOM</strong> in Standard mode.</li>
+            <li>Switch to <strong>Virtual scroll</strong> and compare the count.</li>
+            <li>Select <strong>Jump to end</strong> to reach SKU INV-1000.</li>
+          </ol>
+        </div>
+      </article>
+      <h3 class="subheading">Professional project highlights</h3>
+      <div class="work-grid">
+        <article class="work-card">
+          <p class="project-type">Enterprise SaaS · Performance</p>
+          <h3>OKR dashboard performance</h3>
+          <p>Restored responsiveness in an OKR view with hundreds of objectives and more than 400 key results. Used the Chrome Performance panel to identify long tasks and reduced work in large lists and data processing paths.</p>
+          <ul class="skills" aria-label="Tools and techniques"><li>Angular CDK</li><li>OnPush</li><li>Web Workers</li><li>Chrome DevTools</li></ul>
+        </article>
+        <article class="work-card">
+          <p class="project-type">Enterprise SaaS · Product feature</p>
+          <h3>Strategy Roadmap</h3>
+          <p>Delivered the roadmap module from editing through viewing. Built theme and sub-theme workflows, Gantt timelines, a D3 tree, OKR associations, role-based visibility, and PDF export.</p>
+          <ul class="skills" aria-label="Tools and techniques"><li>DHTMLX Gantt</li><li>D3.js</li><li>Role-based UI</li><li>PDF export</li></ul>
+        </article>
+        <article class="work-card">
+          <p class="project-type">Enterprise SaaS · Product feature</p>
+          <h3>OKR check-ins and drilldowns</h3>
+          <p>Built check-in history, cockpit drilldowns, quick views, and the check-in panel. Fixed parent key-result histories so they reflect updates from sub-key results across department, team, and user views.</p>
+          <ul class="skills" aria-label="Tools and techniques"><li>Angular</li><li>RxJS</li><li>REST APIs</li><li>Reactive Forms</li></ul>
+        </article>
+        <article class="work-card">
+          <p class="project-type">Platform · Shared UI</p>
+          <h3>Reusable Angular components</h3>
+          <p>Built more than 10 shared components, including dropdowns, date pickers, and filter controls. Used them across product screens to keep recurring interactions consistent.</p>
+          <ul class="skills" aria-label="Tools and techniques"><li>Angular Material</li><li>ng-bootstrap</li><li>TypeScript</li><li>i18n</li></ul>
+        </article>
+        <article class="work-card">
+          <p class="project-type">Platform · Modernization</p>
+          <h3>Angular version upgrades</h3>
+          <p>Worked through an incremental migration from Angular 16 to 21. Addressed compatibility issues and introduced standalone components and Signals where they fit existing screens.</p>
+          <ul class="skills" aria-label="Tools and techniques"><li>Angular CLI</li><li>Standalone components</li><li>Signals</li><li>TypeScript</li></ul>
+        </article>
+        <article class="work-card">
+          <p class="project-type">Enterprise SaaS · Collaboration</p>
+          <h3>Collaborative rich text</h3>
+          <p>Integrated Codox for live editing in rich-text workflows built with Quill and TinyMCE. Extended editor behavior with custom blots, list formats, and block formats.</p>
+          <ul class="skills" aria-label="Tools and techniques"><li>Codox</li><li>Quill</li><li>TinyMCE</li><li>Custom formats</li></ul>
+        </article>
+        <article class="work-card">
+          <p class="project-type">Enterprise SaaS · Integration</p>
+          <h3>Real-time product updates</h3>
+          <p>Integrated Pusher so Angular screens could react to live updates. Connected event-driven refreshes with the product’s existing data workflows.</p>
+          <ul class="skills" aria-label="Tools and techniques"><li>Pusher</li><li>WebSocket</li><li>RxJS</li><li>REST APIs</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="skill-section" id="skills" aria-labelledby="skills-title">
+      <div class="wrap section">
+        <p class="eyebrow">Technical skills</p>
+        <h2 id="skills-title">Tools I use in Angular projects</h2>
+        <div class="skill-grid">
+        <article class="skill-group">
+          <h3>Angular and TypeScript</h3>
+          <ul class="skills" aria-label="Angular and TypeScript"><li>Angular</li><li>TypeScript</li><li>JavaScript</li><li>Standalone components</li><li>Signals</li><li>Angular Router</li><li>Reactive Forms</li><li>Custom validators</li><li>Lazy loading</li><li>Guards and interceptors</li></ul>
+        </article>
+        <article class="skill-group">
+          <h3>Reactive patterns and state</h3>
+          <ul class="skills" aria-label="Reactive patterns and state"><li>RxJS</li><li>Observables and Subjects</li><li>NgRx</li><li>Reactive services</li><li>Request cancellation</li><li>Debounced search</li></ul>
+        </article>
+        <article class="skill-group">
+          <h3>Performance engineering</h3>
+          <ul class="skills" aria-label="Performance engineering"><li>Chrome DevTools</li><li>Angular CDK Virtual Scroll</li><li>OnPush</li><li>trackBy</li><li>Web Workers</li><li>Pagination</li><li>Infinite scrolling</li></ul>
+        </article>
+        <article class="skill-group">
+          <h3>UI and accessibility</h3>
+          <ul class="skills" aria-label="UI and accessibility"><li>Angular Material</li><li>ng-bootstrap</li><li>Bootstrap</li><li>Tailwind CSS</li><li>HTML</li><li>CSS</li><li>i18n</li><li>Figma handoff</li></ul>
+        </article>
+        <article class="skill-group">
+          <h3>Data visualization and reports</h3>
+          <ul class="skills" aria-label="Data visualization and reports"><li>Highcharts</li><li>D3.js</li><li>DHTMLX Gantt</li><li>DHTMLX Scheduler</li><li>jsPDF</li><li>html2canvas</li></ul>
+        </article>
+        <article class="skill-group">
+          <h3>Integrations and tooling</h3>
+          <ul class="skills" aria-label="Integrations and tooling"><li>REST APIs</li><li>Pusher</li><li>WebSocket</li><li>Quill</li><li>TinyMCE</li><li>Codox</li><li>Git</li><li>Angular CLI</li><li>ESLint</li></ul>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience" id="experience" aria-labelledby="experience-title">
+      <div class="wrap section experience-inner">
+        <div>
+          <p class="eyebrow">Experience</p>
+          <h2 id="experience-title">4+ years in enterprise SaaS</h2>
+        </div>
+        <div class="experience-details">
+          <h3>Angular Frontend Development · Profit.co</h3>
+          <p class="dates">July 2022 to October 2026 · Madurai, India</p>
+          <p>Worked across OKR and frontend framework modules, helping deliver Angular features and upgrades. Coordinated sprint work, reviewed code, and mentored four developers.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-inner">
+        <div>
+          <h2 id="contact-title">Have an Angular project in mind?</h2>
+          <p>Send the Angular version and the workflow you want to improve. I can help scope a performance audit, frontend fix, or upgrade.</p>
+        </div>
+        <div class="contact-links">
+          <a class="button primary" href="mailto:laravinthdev@gmail.com">Email Aravinth</a>
+          <a href="https://github.com/Aravinthkumardev">GitHub profile</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>Aravinth Kumar</span><span>Angular Developer · India</span></footer>
+</body>
+</html>
