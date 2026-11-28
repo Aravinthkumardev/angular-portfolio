@@ -34,19 +34,19 @@
           </div>
         </div>
         <figure class="benchmark" aria-labelledby="benchmark-label">
-          <figcaption id="benchmark-label">Inventory dashboard benchmark</figcaption>
-          <p class="chart-subtitle">Rows mounted in the DOM</p>
-          <div class="chart" role="list" aria-label="Measured DOM row counts at the top of the list">
+          <figcaption id="benchmark-label">100,000-record inventory demo</figcaption>
+          <p class="chart-subtitle">What each mode mounts in the DOM</p>
+          <div class="chart" role="list" aria-label="Conceptual rendering difference, not to scale">
             <div class="chart-entry" role="listitem">
-              <div class="chart-label"><span>Standard rendering</span><strong>1,000</strong></div>
+              <div class="chart-label"><span>Standard rendering</span><strong>All matches</strong></div>
               <div class="bar-track" aria-hidden="true"><div class="bar standard"></div></div>
             </div>
             <div class="chart-entry" role="listitem">
-              <div class="chart-label"><span>CDK Virtual Scroll</span><strong>11</strong></div>
+              <div class="chart-label"><span>CDK Virtual Scroll</span><strong>Visible window</strong></div>
               <div class="bar-track" aria-hidden="true"><div class="bar virtual"></div></div>
             </div>
           </div>
-          <div class="benchmark-note">Chromium test at the top of a list of 1,000 synthetic inventory records.</div>
+          <div class="benchmark-note">The live dashboard generates 100,000 synthetic records and reports actual DOM counts. Bars are illustrative, not to scale.</div>
         </figure>
       </div>
     </section>
@@ -66,7 +66,7 @@
           <ol>
             <li>Take note of <strong>Rows in the DOM</strong> in Standard mode.</li>
             <li>Switch to <strong>Virtual scroll</strong> and compare the count.</li>
-            <li>Select <strong>Jump to end</strong> to reach SKU INV-1000.</li>
+            <li>Select <strong>Jump to end</strong> to reach SKU INV-100000.</li>
           </ol>
         </div>
       </article>
